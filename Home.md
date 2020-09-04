@@ -9,6 +9,6 @@ Notandinn fer á vefsíðuna og getur skráð sig inn ef þörf er á því, ann
 
 Notandinn fær upplýsingar um tjaldsvæðin; verð, staðsetning og hvort að það séu opin, lokuð eða uppbókuð pláss.
 
-Ef að notandinn ákveður að bóka *opið* pláss, þyrfti sá að skrá sig inn áður en færslan hefst, eftir að því hefur verið lokið verður notandanum sennt á síðuna til þess að greiða/panta (þessar upplýsingar uppfæra síðan gögnin í gagnagrunni).
+Ef að notandinn ákveður að bóka **opið** pláss, þyrfti sá að skrá sig inn áður en færslan hefst, eftir að því hefur verið lokið verður notandanum sennt á síðuna til þess að greiða/panta (þessar upplýsingar uppfæra síðan gögnin í gagnagrunni).
 
 Að lokum fær notandinn síðu fyrir staðfestingu á greiðslu og nauðsynlegar upplýsingar fyrir komu á tjaldsvæðis.
