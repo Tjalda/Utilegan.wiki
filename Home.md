@@ -12,3 +12,6 @@ Notandinn fær upplýsingar um tjaldsvæðin; verð, staðsetning og hvort að �
 Ef að notandinn ákveður að bóka **opið** pláss, þyrfti sá að skrá sig inn áður en færslan hefst, eftir að því hefur verið lokið verður notandanum sennt á síðuna til þess að greiða/panta (þessar upplýsingar uppfæra síðan gögnin í gagnagrunni).
 
 Að lokum fær notandinn síðu fyrir staðfestingu á greiðslu og nauðsynlegar upplýsingar fyrir komu á tjaldsvæðis.
+
+# Tilkomandi útlit
+https://github.com/The-Cold-One/UI-UX/blob/master/smari-skissa_3.pdf
