@@ -1,4 +1,3 @@
-# Notandi
 <img src="https://media.discordapp.net/attachments/748842818591784960/750717959315390464/unknown.png" width="500">
 
 Notandinn fer á vefsíðuna og getur skráð sig inn ef þörf er á því, annars getur notandinn farið beint í að leita sér að tjaldsvæði með kortinu eða með leitarkerfinu.
