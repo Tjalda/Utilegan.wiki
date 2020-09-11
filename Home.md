@@ -3,7 +3,7 @@
 
 ## Notkun
 [[Notandi|User Case Notandi]]  
-[[Tjaldvörður|User Case Tjaldvörður]]
+[[Tjaldvörður|User Case Tjaldvörður]]  
 [[Admin|User Case Admin]]
 
 # Tilkomandi útlit
