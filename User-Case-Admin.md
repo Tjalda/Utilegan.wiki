@@ -1,1 +1,1 @@
-<img src="https://cdn.discordapp.com/attachments/748842818591784960/753953438630412308/Untitled_Diagram_1.png">
+<img src="https://cdn.discordapp.com/attachments/748842818591784960/753953438630412308/Untitled_Diagram_1.png" width="500">
