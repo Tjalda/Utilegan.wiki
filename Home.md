@@ -2,7 +2,7 @@
 **Í grunni er hugmyndin sá að geta séð opin, lokuð eða bókuð svæði og pantað tjaldsvæðis gistingu á auðveldari hátt.**
 
 ## Notkun
-[[Notandi|User Case - Notandi]]
+[[Notandi|User Case - Notandi]]  
 [[Tjaldvörður|User Case - Tjaldvörður]]
 
 # Tilkomandi útlit
