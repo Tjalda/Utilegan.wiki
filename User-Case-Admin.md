@@ -4,5 +4,5 @@
 ## Admin
 
 Admin getur þurft að skrá sig inn og leysa allskonar vandarmál.
-Hann gæti þurft að  bæta við, breyta eða eyða notendum, það sama gæti gerst með tjaldsvæði. Admin gæti kanski þurft að við öðrum admin eða tjaldverði í systemið.
+Hann gæti þurft að  bæta við, breyta eða eyða notendum, það sama gæti gerst með tjaldsvæði. Admin gæti kanski þurft að bæta við öðrum admin eða tjaldverði í systemið.
 
