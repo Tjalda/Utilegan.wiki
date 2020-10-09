@@ -7,7 +7,7 @@
 [[Admin|User Case Admin]]
 
 ## Vinnuflæði / Vefkerfi
-[[Git vinnuflæði|Git Vinnuflaedi]]
+[[Git vinnuflæði|Git Vinnuflaedi]]  
 [[Vefkerfið (Stack)|Vefkerfi]]
 
 ## Tilkomandi útlit (Wireframes)
