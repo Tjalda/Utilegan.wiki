@@ -6,5 +6,8 @@
 [[Tjaldvörður|User Case Tjaldvörður]]  
 [[Admin|User Case Admin]]
 
+## Vinnuflæði
+[[Git vinnuflæði|Git Vinnuflaedi]]
+
 ## Tilkomandi útlit (Wireframes)
 https://github.com/The-Cold-One/UI-UX/blob/master/smari-skissa_3.pdf
