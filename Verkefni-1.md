@@ -8,11 +8,5 @@
 [[Tjaldvörður|User Case Tjaldvörður]]  
 [[Admin|User Case Admin]]
 
-
-## Vinnuflæði / Vefkerfi
-[[Git vinnuflæði|Git Vinnuflæði]]  
-[[Vefkerfið (Stack)|Vefkerfið]]
-
-
 ## Tilkomandi útlit (Wireframes)
 [Wireframes / skissur](https://github.com/The-Cold-One/UI-UX/blob/master/smari-skissa_3.pdf)
