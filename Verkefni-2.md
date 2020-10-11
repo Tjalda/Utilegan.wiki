@@ -5,7 +5,7 @@ Vue.js er progressively hannað og vinnur mjög hratt á vefnum, það var með 
 Vue er einnig mjög modular og er því létt að nota það eins og plug and play.  
 
 ━━  
-**Bakendinn**
+**Bakendinn**  
 Í bakendanum er einnig notað [Firebase frá Google](http://firebase.google.com) til þess að vinna í auðkenningu og gagnavinnslu, því eru gögnin geymd í Cloud Firestore.
 
 ━━  
