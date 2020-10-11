@@ -1,4 +1,9 @@
 ## Söfn og frameworks
+Vue.js er progressively hannað og vinnur mjög hratt á vefnum, það var með hraða í huga þegar það er smíðað. Vue hefur einnig stóran hóp af fylgjendum sem veitir byrjendum fullt af hjálp. 
+Vue er einnig mjög modular og er því létt að nota það eins og plug and play.
+
+Bulma var fyrir valinu fyrir margar af sömu ástæðum og Vue. Bulma er einfalt að læra,  modular í hönnun og með gott community á bak við sig.
+
 
 ## Git vinnuflæði
 
