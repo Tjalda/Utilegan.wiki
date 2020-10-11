@@ -13,7 +13,8 @@ Vue er einnig mjög modular og er því létt að nota það eins og plug and pl
 Við höfum ákveðið að nota [Bulma](https://bulma.io/), það var valið fyrir margar af sömu ástæðum og Vue.  
 Bulma er einfalt að læra, modular í hönnun og með gott community á bak við sig.
 
-## Git vinnuflæði
+## Git vinnuflæði og skipting
+Tristan vinnur á bakenda og gagnasöfnum, Mikael og Smári vinna smá blandað með framenda og HTML/CSS.
 
 ## Vinnuáætlun
 [Útilegan - Vinnuáætlun](https://github.com/Tjalda/Utilegan/projects/1)
