@@ -14,7 +14,9 @@ Við höfum ákveðið að nota [Bulma](https://bulma.io/), það var valið fyr
 Bulma er einfalt að læra, modular í hönnun og með gott community á bak við sig.
 
 ## Git vinnuflæði og skipting
-Tristan vinnur á bakenda og gagnasöfnum, Mikael og Smári vinna smá blandað með framenda og HTML/CSS.
+Tristan vinnur á bakenda og gagnasöfnum, Mikael og Smári vinna smá blandað með framenda og HTML/CSS. Við munum nýta okkur gitFLow branching aðferðina
 
 ## Vinnuáætlun
 [Útilegan - Vinnuáætlun](https://github.com/Tjalda/Utilegan/projects/1)
+
+
