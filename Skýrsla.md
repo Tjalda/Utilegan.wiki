@@ -1,4 +1,8 @@
-**Niðurstaða**  
+**Tækniskólinn - VEFÞ2VÞ05DU - 2020**  
+*Mikael Andri Ingason - Smári Steinar Stefánsson - Tristan Pétur Andersen Njálsson*
+
+
+### Niðurstaða 
 Verkefni gekk kannski ekki eins vel og við vildum, en við náðu þó allavegana að gera eitthvað.  
 ...
 
