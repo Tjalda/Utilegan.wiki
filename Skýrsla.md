@@ -4,7 +4,11 @@
 
 ### Niðurstaða 
 Verkefni gekk kannski ekki eins vel og við vildum, en við náðu þó allavegana að gera eitthvað.  
-...
+Verkefnið byrjaði hægt vegna þess að við vorum ekki alveg með tökin á Vue, t.d við ætluðum að sleppa single page components og hafa bara nokkur HTML skjöl, en eftir smá erfiðleika kom allt í gang. Síðan var líka vandamál að við vorum með mismunandi útgáfur á vue, svo sumt þurfti að endurgera.
+
+Það var auðvitað smá klúður að gleyma að nota CSS library, en vefsíðan kom samt ágætlega vel út í lokin.
+
+Meirihluti síðunar er kominn, það er bara gagnagrunnurinn sem vantar til að gefa síðunni smá líf.
 
 ━━  
 **Hvað höfum við vilja gera meira?**  
