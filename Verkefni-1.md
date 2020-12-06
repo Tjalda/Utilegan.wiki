@@ -1,7 +1,7 @@
 ## Útilegan
-Í grunni er hugmyndin sá að geta séð opin, lokuð eða bókuð svæði og pantað tjaldsvæðis gistingu á auðveldari hátt.
+Hugmyndin er að búa til vefsíðu sem sýnir notandanum tjaldsvæði, hvar þau eru bókuð og laus. Notandinn fær gagnvirkt kort þar sem hann getur skoðað svæðin ýtarlega og getur þanning pantað svæði til að tjalda á.
 
-***
+Notandinn á að geta skráð sig inn og séð gamlar og virkar bókanir og geta afpantað þær.
 
 ## Notkun (User stories/flows)
 [[Notandi|User Case Notandi]]  
